@@ -1070,5 +1070,13 @@
     "limit_up_count": 86,
     "advance_ratio": 68.14,
     "selected_amount": 163336318751.0
+  },
+  {
+    "report_date": "2026-12-03",
+    "generated_at": "2026-12-04T06:16:07+08:00",
+    "selected_count": 160,
+    "limit_up_count": 82,
+    "advance_ratio": 63.29,
+    "selected_amount": 113285642520.0
   }
 ]
